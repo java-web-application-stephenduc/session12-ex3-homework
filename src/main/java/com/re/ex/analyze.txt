@@ -1,0 +1,11 @@
+                   --------PHẦN 1 -------
+
+Việc đưa các thông số cấu hình (ví dụ như Database URL, thông tin cổng, thông số bảo mật) vào file application.properties thay vì viết cứng trong code Java mang lại nhiều lợi ích:
+
+1. Tách biệt rõ ràng giữa logic nghiệp vụ và cấu hình, giúp mã nguồn gọn gàng và dễ bảo trì.
+2. Cho phép thay đổi cấu hình mà không cần biên dịch lại toàn bộ ứng dụng, chỉ cần chỉnh sửa file properties.
+3. Đảm bảo tính linh hoạt khi triển khai trên nhiều môi trường (development, staging, production) bằng cách sử dụng các file cấu hình khác nhau.
+4. Giảm nguy cơ lộ thông tin nhạy cảm trong code, vì có thể quản lý tập trung và bảo mật file cấu hình.
+5. Hỗ trợ tốt hơn cho việc tự động hóa và DevOps, khi cấu hình có thể được quản lý bởi các công cụ triển khai.
+
+Nhờ đó, Spring Boot trở nên dễ dàng mở rộng, bảo trì và triển khai trong thực tế.
